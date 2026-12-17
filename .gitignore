@@ -1,0 +1,18 @@
+# audio, models and local data never go in this repo
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+work/
+third_party/
+acc/
+out/
+__pycache__/
+.venv*/
+scores.json
+checkpoints/
